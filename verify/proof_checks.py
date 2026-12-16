@@ -30,7 +30,7 @@ def check_document(tex):
     assert level == 0, "Unbalanced braces"
     assert "$" not in re.sub(r"\$[^$\n]+\$", "", body), "Unbalanced inline mathematics"
     displays = re.findall(r"(?ms)^\\\[\s*$.*?^\\\]\s*$", body)
-    assert len(displays) == len(re.findall(r"(?m)^\\\[$", body)) == 134
+    assert len(displays) == len(re.findall(r"(?m)^\\\[$", body)) == 156
     assert len(re.findall(r"(?m)^\\\]$", body)) == len(displays)
 
     sections = re.split(r"(?m)^\\section\{", body)[1:]
@@ -49,6 +49,7 @@ def check_document(tex):
     refs = set(re.findall(r"\\(?:eq)?ref\{([^}]+)\}", body))
     assert not refs.difference(labels), refs.difference(labels)
     bib = re.findall(r"\\bibitem(?:\[[^]]+\])?\{([^}]+)\}", body)
+    assert len(bib) == 18, "Expected 18 bibliography entries"
     assert len(bib) == len(set(bib)), "Duplicate citation key"
     cited = {key.strip() for group in re.findall(r"\\cite(?:\[[^]]+\])?\{([^}]+)\}", body)
              for key in group.split(",")}

@@ -1,7 +1,7 @@
 {
   "resource_type": {"id": "publication-preprint"},
   "title": "Rigidity of Smooth Magnetic Billiards with a Foliated Grazing Collar",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "publication_date": "2026-12-17",
   "publisher": "Zenodo",
   "creators": [
@@ -26,7 +26,7 @@
       "affiliations": []
     }
   ],
-  "description": "<p>Let a unit-speed particle move in a bounded strictly convex planar domain with smooth boundary of everywhere positive curvature. Between specular reflections the particle follows circles of fixed radius in a constant nonzero magnetic field. We prove that the table is a disk if an open annulus containing a full strip at either grazing end of the collision section is continuously foliated by individually invariant essential circles of regular first returns. Conversely, every disk has such a foliation at both ends. The collar may be arbitrarily thin. The result includes weak, intermediate and strong fields, even when the field strength equals the boundary curvature on an arc.</p><p>First-return geometry and the second variation settle the curvature-matching cases. In the regular regimes a signed short-arc action gives a jointly analytic translation coordinate. Recovery of the intermediate reflections from endpoint derivatives constrains its maximal complex strip. Estimates for the angular derivative and for the logarithm of the curvature parameter, together with nonlinear isolation of stationary polygons containing circular arcs, rule out a nonconstant curvature profile.</p>",
+  "description": "<p>Let a unit-speed particle move in a bounded strictly convex planar domain with smooth boundary of everywhere positive curvature. Between specular reflections the particle follows circles of fixed radius in a constant nonzero magnetic field. We prove that the table is a disk if an open annulus containing a full strip at either grazing end of the collision section is continuously foliated by individually invariant essential circles of regular first returns. Conversely, every disk has such a foliation at both ends. The collar may be arbitrarily thin. The result includes weak, intermediate and strong fields, even when the field strength equals the boundary curvature on an arc.</p><p>At the positive grazing end, first-return geometry and the second variation settle the curvature-matching cases. At the opposite end, reversal changes the sign of the field. In the regular regimes a signed short-arc action gives a jointly analytic translation coordinate. Recovery of the intermediate reflections from endpoint derivatives constrains its maximal complex strip. For nonalgebraic boundaries we prove that a marked incidence remains free over the rest of the itinerary after extending the constants. In finite jet dimension, two successive specializations at tangency yield an obstruction from the order of a discriminant when the offset tangents are distinct. A rational direction field rules out the remaining case. In infinite jet dimension, the change of centers induced by a dependence would have to preserve the Euclidean metric. Estimates for the angular derivative and for the logarithm of the curvature parameter, together with nonlinear isolation of stationary polygons containing circular arcs, rule out a nonconstant curvature profile.</p>",
   "subjects": [
     {"subject": "Magnetic billiards"},
     {"subject": "Birkhoff conjecture"},

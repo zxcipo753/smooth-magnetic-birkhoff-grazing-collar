@@ -17,6 +17,7 @@
 \newtheorem*{mainthm}{Theorem}
 \newtheorem*{chartlemma}{Chart lemma}
 \newtheorem*{recoverylemma}{Endpoint lemma}
+\newtheorem*{transportlemma}{Nonalgebraic transport lemma}
 \newtheorem*{limitlemma}{Exponential limit lemma}
 \newtheorem*{isolationlemma}{Isolation lemma}
 \newtheorem{proposition}{Proposition}
@@ -55,8 +56,8 @@ a constant nonzero magnetic field. We prove that the table is a disk if
 the collision map admits a continuous foliation by invariant essential
 circles in a full neighborhood of either grazing end. No transverse
 differentiability is required. The result includes fields equal to the
-boundary curvature along an arc. At such contacts we use first returns
-and the second variation. In the regular regimes a signed action yields
+boundary curvature along an arc. At the positive grazing end we treat
+curvature matches by first returns and the second variation. In the regular regimes a signed action yields
 an analytic translation coordinate. We recover intermediate reflections
 from the two ends of an itinerary and use the resulting continuation
 to study a single rational family of polygons. A cubic term at resonant
@@ -87,8 +88,10 @@ disk. Conversely every disk has such a foliation at both ends, for every $B>0$.
 
 The strip means all boundary positions at all sufficiently small positive angles from the
 specified end. The annulus may be arbitrarily thin. An ordinary topological foliation by
-such circles gives the same product formulation by \S\ref{sec:2.1}. The hypothesis
-includes smooth foliations. The conclusion holds for $B<\min\kappa$, for
+such circles gives the same product formulation by \S\ref{sec:2.1}. In particular
+the leaves are disjoint and have local product charts. A covering by invariant
+curves through all points need not specify either property.
+The conclusion holds for $B<\min\kappa$, for
 $\min\kappa\le B\le\max\kappa$ including equality arcs, and for $B>\max\kappa$. In
 particular total foliation of the colliding annulus implies circularity even in a strong
 field. If a convention leaves grazing contacts undefined, it is enough for the annulus to
@@ -101,12 +104,14 @@ explained at the end of \S\ref{sec:2}.
 \item A circle of radius $1/B$ strictly inside the table is a periodic orbit of the free flow
 and has no state on the collision section. For example, if an ellipse contains a disk of
 radius greater than $1/B$, it admits an open set of centers of such flights. No rigidity
-of the table follows from this open set.
-\item An individual invariant phase circle, even one made entirely of periodic points, leaves a
-different problem. For instance take a smooth constant-width table of width $w$, with
+of the table follows from this open set. Robnik and Berry \cite{RB} describe
+these free components and two-arc trajectories associated with diameters.
+\item M.~Bialy \cite[pp.~2--3]{BR} observed that in a weak magnetic field the diameters
+of a constant-width curve give a two-periodic rotational invariant curve. We give an
+explicit example and check the first-return condition. Take a smooth table of constant width $w$, with
 $0<B<\min\kappa$ and $Bw<2$. One noncircular example has support function
 $1+\varepsilon\cos(3v)$ with $0<\varepsilon<1/8$. Its width is two and its curvature
-radius is $1-8\varepsilon\cos(3v)>0$. On any smooth table of width $w$ the opposite
+radius is $1-8\varepsilon\cos(3v)>0$. On any smooth table of constant width $w$ the opposite
 support points differ by $w$ times a unit normal, by differentiating the width identity.
 The short flight between them has initial angle $d=\arccos(Bw/2)$. The arrival and
 reflected angles give the same $d$ at the other end. This is a genuine interior flight. By
@@ -121,11 +126,23 @@ compactness. Thus a noncircular table can have this two-periodic invariant curve
 with gaps likewise does not supply the full strip used in the proof.
 \end{itemize}
 
+Bialy's Theorem~1.1 in \cite{BR} constructs noncircular centrally symmetric tables near
+circles with a four-periodic rotational curve of rotation number $1/4$ or $3/4$.
+His Theorem~1.2 gives rigidity when the table is invariant under rotation by
+$2\pi/k$, $k\ge2$, and a rotational curve consists of $k$-periodic points.
+It assumes either sufficient closeness to a circle of radius less than $R$,
+or $R>c\rho_{\max}$, where $\rho_{\max}=\max_l 1/\kappa(l)$ and $c$ is $\sqrt2$
+for even $k$ and $2\sqrt2$ for odd $k$. Our collar may be too thin to contain
+any prescribed period. We use the filling by invariant circles, with no symmetry
+or restriction on $R>0$.
+
 \subsection*{Relation to the billiard rigidity problem}
 
 For straight flights the Birkhoff--Poritsky problem asks how a family
 of caustics constrains a convex table \cite{Bir,Por}. An ellipse admits
-such a family near its boundary. For centrally symmetric tables, Bialy
+such a family near its boundary. Lazutkin \cite{Laz} proved the existence of a
+positive-measure family of near-boundary caustics for sufficiently smooth
+strictly convex tables of positive curvature. For centrally symmetric tables, Bialy
 and Mironov proved ellipticity under a $C^1$ foliation by convex caustics
 with rotation numbers in $(0,1/4]$ \cite{BM22}. The two papers
 \cite{P,O} treat an arbitrarily thin collar in the smooth Euclidean
@@ -134,37 +151,48 @@ derives analytic regularity, while \cite{O} takes a foliation by
 physical caustics as its starting point.
 
 A magnetic field distinguishes the two orientations of a tangent
-flight. Berglund and Kunz studied the twist and the invariant curves
+flight \cite{RB}. Berglund and Kunz studied the twist and the invariant curves
 near glancing collisions in the different field regimes \cite{BK}.
 Even the presence of many such curves leaves open what follows when
 they fill a whole neighborhood. A related rigidity method uses
 conjugate points. Bialy proved that a nonzero magnetic field on a
 conformally flat torus produces orbits with conjugate points
-\cite{B00}. For billiards his weak-field theorem \cite{B12}
-gives circularity under total integrability when $B<\min\kappa$.
-Bialy asked whether total integrability also forces a circle in a
-strong constant field \cite[Question~1, p.~1]{B26}.
-The theorem above answers this question in the stated smooth convex
-class using only one end of the collision annulus.
+\cite{B00}. For $B<\min\kappa$, Bialy's total-integrability theorem
+\cite[Definition~1.1 and Theorem~1.2]{B12} gives circularity under a covering
+assumption on the whole phase space. Through each point there must pass a
+closed noncontractible invariant curve. Bialy asks the strong-field question
+in \cite[Question~1, p.~1]{B26}, also posed in \cite[\S9.4(1)]{BM26}.
+For total integrability in the sense of a foliation by invariant graphs,
+our theorem answers it in the stated smooth convex class. Restricting such a
+foliation to one end suffices.
 
 There is a specific difficulty in passing from the whole annulus to a
 collar. At one end a first return can travel almost a full Larmor
 circle even as its endpoints coalesce. At a curvature match the
 leading relation between angle and displacement degenerates. We deal
-with the match before introducing any coordinate that divides by a
+with the match at $d=0$ before introducing any coordinate that divides by a
 curvature difference. In the strong-field regime we use the short
 complement of a long flight. This puts the stationary equations for
-the regular regimes in a common form. The hypothesis supplies no
-polynomial integral, so the algebraic obstructions of
-\cite{BM16,BMS} do not by themselves settle the question.
-For the broader context of integrability in these models see
-\cite{BM26}.
+the regular regimes in a common form.
+
+A different approach assumes a nonconstant integral polynomial in velocity.
+The algebraic obstructions of \cite{BM16,BMS} leave possible exceptional
+fields. D.~Bhandari \cite[Theorem~1.1]{Bh} proves disk rigidity for a smooth
+simple closed wall when $R$ is less than half its maximal embedded tubular
+radius and the coefficients are smooth up to the boundary of the swept region.
+Q.~Wu \cite[Theorem~2 and Corollary~3]{Wu} treats every nonzero field for
+an integral on the interior unit tangent bundle with coefficients continuous
+up to the reflecting arcs. The $C^1$ arcs then lie on concentric circles or
+on parallel lines, giving a disk in the bounded convex case. Our hypothesis
+requires only a local foliation. No polynomial integral is assumed.
 
 \subsection*{Proof strategy}
 
 At the positive end a tangent Larmor circle can change from a local exterior to a local
-interior circle. We first settle all attained values of the field by a first-hit and
-second-variation argument. In the remaining regimes an oriented short step, possibly after
+interior circle. For a collar at $d=0$ the first hit and second variation
+settle all $B$ attained by $\kappa$. At $d=\pi$ reversal gives signed field
+$-B$, so there is no curvature match even for these values of $B$.
+In the remaining regimes an oriented short step, possibly after
 inversion, gives a signed variational problem. Its Fourier derivative yields an analytic
 boundary and a jointly analytic translation coordinate.
 
@@ -189,8 +217,8 @@ estimates for the last vertex reaching a chosen depth.
 \toprule
 \textbf{Sections} & \textbf{What is proved} & \textbf{Hypothesis used at this step}\\
 \midrule
-\ref{sec:2} & Either the attained field forces a circle or the return gives an ordered
-short-step problem. & First collisions on a whole strip, with invariant leaves at just the
+\ref{sec:2} & At $d=0$ an attained field forces a circle. All other cases give an
+ordered short-step problem. & First collisions on a whole strip, with invariant leaves at just the
 chosen end.\\
 \addlinespace[5pt]
 \ref{sec:3} & The table and a family of impact coordinates are analytic in a common
@@ -270,7 +298,8 @@ considered. Constants may depend on the fixed table, the field and stated fixed 
 Let $T$ be the positive unit tangent and $N=J_0T$ the inward normal. Time reversal at the
 same boundary point, with reflection included, takes $d$ to $\pi-d$ and the field to $-B$.
 It conjugates the inverse return to the reversed-field return. We can therefore work at
-$d=0$ with signed field $F=B$ or $F=-B$.
+$d=0$ with signed field $F=B$ or $F=-B$. Only the original $d=0$ end can have
+$F=\kappa$. For the distinction between glancing regimes see \cite{RB,BK}.
 
 The product formulation in \S\ref{sec:1} also follows if one starts with an ordinary
 topological foliation by embedded essential circles on a connected open neighborhood of
@@ -327,9 +356,16 @@ tangent has component $\sin d'$ along that normal. At fixed terminal position,
 differentiating the initial velocity direction, the chord angle minus $\tau/2$ up to a
 constant, gives $F(\cos d+\sin d\cot\tau)$ per unit initial arclength. Subtract $\kappa$
 for the change of the tangent direction. The incoming edge gives the same contribution
-with its own $\tau$, and the gauge derivatives cancel. This proves \eqref{eq:2.1}. The
-generating equations also give preservation of the positive area $\sin d\,dl\,dd$ at real
-collisions.
+with its own $\tau$, and the gauge derivatives cancel. This proves \eqref{eq:2.1}.
+
+Area preservation also holds at a transverse semicircle, where the endpoint
+projection is singular. The Frenet formulas give
+\[
+ C_\pm=P+(N\cos d\mp T\sin d)/F,\qquad
+ \det(\partial_l C_\pm,\partial_d C_\pm)=-\sin d/F .
+\]
+Since $C_+(l,d)=C_-(l',d')$ along the flight, pulling back center area gives
+preservation of $\sin d\,dl\,dd$ without division by $\sin\tau$.
 
 \subsection{What the two twists imply}\label{sec:2.2}
 
@@ -497,14 +533,16 @@ most some $L<\pi$ for all sufficiently small $d$. For such angles $a,b$,
 \]
 In \eqref{eq:2.1} the first term inside the brackets is $2B(\cos d-1)=O(d^2)$. The
 cotangent term gives strictly positive $H_0$ in the first case and strictly negative $H_0$
-in the second. Both contradict the required sign. This exhausts all attained values unless
+in the second. Both contradict the required sign. At $d=0$ this exhausts all attained values unless
 the boundary has constant curvature.
 
 \subsection{Signed steps and the disk}\label{sec:2.5}
 
 If $\kappa-F$ is strictly of one sign, at an increasing arclength step of size $a$ the
 signed short departure angle is $(\kappa-F)a/2+O(a^2)$, uniformly. This follows by
-subtracting half the signed turning of the flight from the chord direction. For
+subtracting half the signed turning of the flight from the chord direction.
+At $F=0$ the leading term is the ordinary grazing relation $\kappa a/2$
+underlying Lazutkin's coordinates \cite{Laz}. For
 $F<\min\kappa$ the positive small step is the physical first hit. In local tangent
 coordinates the gap between flight and boundary starts with positive slope $\tan d$ and
 has strictly negative second derivative near the start, uniformly, which proves this
@@ -544,7 +582,8 @@ crossing as in \S\ref{sec:2.5} applies. Thus in every remaining case there is an
 tail of compact leaves on which the return is continuous and injective by the first-hit
 rule. A continuous injection of a circle into itself is onto, so the proof on that tail
 applies. Even an almost-everywhere requirement of staying on the starting leaf suffices on
-the regular set. At a regular starting point the return is continuous on a neighborhood,
+the regular set, with respect to the full-support area $\sin d\,dl\,dd$ there.
+At a regular starting point the return is continuous on a neighborhood,
 and the leaf label is continuous. Taking limits along the full-measure set and using
 compactness of the circle factor places the returned point on the limiting leaf.
 
@@ -834,21 +873,48 @@ still contains two small factors, and the term $(Ew)'$ has the same property by 
 bounds. This holds on the strip of width $s_0-10\delta$ as in the rational compatibility
 lemma of \cite[\S4]{P}, and at negative rationals by evenness.
 
-For precision, the two buffered divisions use \cite[Lemma~3.5]{O}. On mode $p\ne0$ the
-divisor is $d_p(t)=2i\sin(pt/2)/t$. For $|p|\le N$ first subtract from the numerator the
-interpolant of its values at the included nonzero roots $t_j=2\pi j/p$, with kernels
-$\sin(p(t-t_j)/2)/(p(t-t_j)/2)$. Divide by $d_p$ and set omitted modes to zero.
-Interpolation removes the simple poles. Away from disks of radius $c\min(|p|^{-1},\delta)$
-around these roots the inverse divisor costs $\mathcal P e^{-|p\Im t|/2}$. Inside use the
-maximum principle. This gives the gain of half a shift in the domain. If the included
-values have size $\mathcal P\epsilon^2 e^{-|p|(s_0-a\delta)}$, the residual costs
-$\mathcal P\epsilon^2$ on the smaller domain by the sinc bound and the omitted tail. The
-interpolant's real-axis derivative costs only another polynomial factor.
+\paragraph{The two Fourier divisions.}
+Here is the estimate of \cite[Lemma~3.5, pp.~25--26]{O} with both sets of margins.
+In the order $(\nu,j_0,a,b,J)$ the choices for the first and second divisions are
+\[
+ (1,0,10,3,11),\qquad (1/2,12,13,15,17).
+\]
+Suppose a mean-zero input $f$ is bounded by $M$ on $\mathcal D_{j_0}^{\nu}$.
+For $0<|p|\le N$ let $d_p(t)=2i\sin(pt/2)/t$, with $d_p(0)=ip$.
+At its roots $t_j=2\pi j/p$ with $0<|t_j|<d_0-b\delta$ assume
+$|f_p(t_j)|\le\eta e^{-|p|(s_0-a\delta)}$. Put
+\[
+ R_p(t)=\sum_j f_p(t_j)\frac{\sin(p(t-t_j)/2)}{p(t-t_j)/2},
+ \qquad H_p=(f_p-R_p)/d_p ,
+\]
+using just these roots. All other modes of $H$ are zero. In both applications
+$a\ge j_0$, $b\ge j_0+1$ and $J>\max(a,j_0,b+1)$. Then
+\[
+ \|H\|_{\mathcal D_J^{\nu-1/2}}\le\mathcal P(M+\eta),\qquad
+ \|\partial H-f\|_{\mathcal D_J^\nu}
+       \le\mathcal P(\eta+M e^{-N\delta}).
+\]
+Indeed interpolation removes the simple poles. Integrating $\cos(uz)$ for
+$0\le u\le1$ gives the sinc kernel, whence
+$|R_p|+N^{-1}|R'_p|\le\mathcal P\eta e^{-|p|(s_0-a\delta-|\Im t|/2)}$.
+Outside the nonzero-root disks of radius
+$c\min(|p|^{-1},\delta)$, $|d_p|^{-1}\le\mathcal P e^{-|p\Im t|/2}$ by
+$|\sin(u+iv)|^2=\sin^2u+\sinh^2v$ and the removable value at zero.
+Every disk meeting the target lies in the input and has an included root.
+Maximum modulus carries the quotient bound inside, since the exponential
+weights change by a bounded factor. Thus the input mode bound
+$M e^{-|p|(s_0-j_0\delta-\nu|\Im t|)}$ gains half a shift on division.
+Summing on the smaller strip gives the first estimate. The residual consists of
+$-R_p$ on retained modes and the omitted tail, which gains at least $e^{-N\delta}$.
+The strip losses absorb the geometric sums. Symmetric truncation preserves
+reality and evenness.
 
 Divide $-E$ this way including roots through $|t_j|<d_0-3\delta$. Compatibility gives the
 required values with $a=10$, so the primitive $H_1$ costs $\mathcal P\epsilon$ on
 $\mathcal D_{11}^{1/2}$, with $\partial H_1+E$ quadratic on $\mathcal D_{11}^1$. Form
-$b=a_U^{-1}(H_1+\lambda(t))$ of mean zero. At each rational under consideration with
+$b=a_U^{-1}(H_1+\lambda(t))$ of mean zero by taking
+$\lambda=-\langle a_U^{-1}H_1\rangle/\langle a_U^{-1}\rangle$.
+At each rational under consideration with
 $|t_0|<d_0-14\delta$, compare $H_1$ with $g=a_U\partial w$. The nonzero retained modes of
 $d_p(H_1-g)_p$ are quadratic in value and first jet. When the divisor is nonzero its
 inverse there is polynomially bounded by reducedness. At a zero use
@@ -925,7 +991,7 @@ projections by implicit differentiation. The analytic oval has a single label by
 identity in its real parameter. Consecutive marks are distinct as germs. All cuts are
 invertible phase coordinates.
 
-As in \cite[\S5]{PW}, $E$ is closed under differentiation in the two coordinates of each
+As in \cite[\S5.1]{PW}, $E$ is closed under differentiation in the two coordinates of each
 cut. For example for $P=(x,f(x))$, $(P-C)^2=1$ with squared vector denoting its bilinear
 square, one has
 \[
@@ -959,28 +1025,22 @@ together.
 
 \subsection{The reduced-word input with extended constants}\label{sec:4.2}
 
-We explain why, for this single label, a nonempty list with distinct consecutive marks
-cannot be an identity in the initial increments, even after mixing the two lists above.
-The use of \cite{PW} here is of its field argument, since a conjugated formal graph need
-not have real coefficients.
+We show that no nonempty reduced list, even one mixing the two lists above,
+can act identically on centers. A transported graph need not be real.
 
 \paragraph{Algebraic label.}
-If the oval lies on an irreducible algebraic curve, this label is neither a line nor a
-circle. For the generic plane of centers the degree $e$ of incidence is at least four by
-\cite[\S6]{PW}, ``Degree and full symmetric group''. Jets are rational in position on the
-generic curve. For every fixed length $r$ an actual real list of short steps exists with
-successive marks distinct. Apply \cite[\S12]{PW}, assertion (I), reading the real list
-backwards. The total degree of its marked field over its initial plane is
+For an algebraic oval other than a circle, jets are rational in the generic
+position and incidence has degree $e\ge4$ by \cite[\S6.1]{PW}. For each
+length $r$, take an actual real list of sufficiently short steps with
+successive marks distinct. Read backwards, its marked field has degree
 \[
   e(e-1)^{r-1}.
 \]
-Each subsequent use of the same label omits the immediately preceding root. More
-explicitly, \cite[\S12(I)]{PW} gives the full symmetric group on the $e$ choices at the
+over the initial plane. Indeed, \cite[\S12(I)]{PW} gives the full symmetric group on the $e$ choices at the
 first cut and the point stabilizer acting transitively on the $e-1$ remaining choices at
 every further cut, over the field of the list already traversed. It is this relative
-assertion that allows multiplication of the degrees. It includes $e=4$, for which merely
-knowing transitivity at the first cut would be insufficient. One may start the real list
-at an arbitrarily small step depending on $r$. The degree persists after Taylor
+assertion that allows multiplication of the degrees, including when $e=4$.
+The degree persists after Taylor
 translation and extension of constants. For independence, clear plane denominators in a
 proposed dependence of a basis, then apply \S\ref{sec:4.1} to the products of basis
 entries by plane monomials. The reverse inequality follows from the original algebraic
@@ -1003,96 +1063,522 @@ each embedding of the full list takes its suffix field to the corresponding suff
 The first position over the suffix thus has degree $e$ for one letter and $e-1$ otherwise.
 
 \paragraph{Nonalgebraic label.}
-We need the nonalgebraic part of assertion (I) in \cite[\S12]{PW}. Here is the precise
-assertion we use. Write $E_1$ for the field of the suffix (the cut plane if empty),
-$K_1=L(C_1)$ for the plane of the common cut and $H_1$ for the incidence field of the
-first mark with $C_1$. In this paragraph cuts are numbered from the start of the subword
-in question. Then
+At the junction we need independence over the \emph{whole} suffix.
+For a mark $A$ let $\mathcal J_A$ denote its individual jet field over $L$,
+including its position. Write $K_C=L(C)$ for a cut plane and $E_U$ for the
+field over $L$ of all marks and cuts of a path $U$, with the empty path giving
+its cut plane. In the proof below $E$ will denote a middle path field.
+
+\begin{transportlemma}
+Suppose the real analytic oval has nonalgebraic position. Work over the
+algebraically closed field $L$ of \S\ref{sec:4.1}. In any reduced interval of
+the translated list followed by the reversed transported list, also after
+cancellations and in either orientation, let $C_1$ be the cut after the first
+mark $A$, $E_1$ the suffix field and $H_1=K_{C_1}(\mathcal J_A)$.
+Then the multiplication map
 \[
-  E_1\otimes_{K_1}H_1\ \longrightarrow\ E_1H_1
+ E_1\otimes_{K_{C_1}}H_1\longrightarrow E_1H_1
 \]
-is injective. This is the meaning of free adjunction. In particular the displacement of
-the first position on its unit circle is transcendental over $E_1$. Indeed the two
-coordinates of the position are algebraically independent over $L$, and the circle
-parameter of the center about that position contributes a third independent element. Thus
-the displacement on this same circle over the plane of centers contributes one dimension.
-Injectivity preserves independence of its powers over $E_1$.
+is injective and $E_1H_1/E_1$ is regular. This holds both when
+$h=\operatorname{trdeg}_L\mathcal J_A$ is infinite and when $2\le h<\infty$.
+In particular the position on the unit circle about $C_1$ is transcendental
+over $E_1$.
+\end{transportlemma}
 
-We explain the change of base field in the proof of \cite{PW}. Their theorem on
-the reduction of real formal paths alone would not justify applying it to the conjugated
-graph.
+\begin{proof}
+We adapt the free-end argument of \cite[\S12.1]{PW}. We call adjunction
+with the asserted tensor injection \emph{free}. Regularity here means that
+the extension remains a domain on extension of the base field. We keep the
+two Taylor increments distinct from coefficients in $L$ throughout.
 
-\begin{itemize}
-\item We check the induction on \emph{all} reduced subwords, in either orientation, including
-ones crossing the junction of a list and a reversed transported list. At every subword we
-work in the fraction field of formal series in two independent increments over $L$. The
-two cut derivations have joint constants $L$ by a Laurent expansion and invertibility. In
-an algebraic extension the same follows by differentiating the monic minimal equation.
-Each individual mark has the old label extended to $L$, by \S\ref{sec:4.1}. Its graph
-parameter is submersive. For example the displayed incidence derivative has nonzero
-covector because the radius has square one and its denominator is nonzero. The direction
-along the unit circle about the mark gives the second local coordinate, so the one-mark
-field is the individual jet field with a free circle parameter. The graph jets thus have
-their individual differentiation identities, and both tangent offsets are generic plane
-points. For the last assertion an algebraic offset would give an algebraic position by
-recovering the normal from the moving offset. A constant offset would mean a circle.
-\item In \cite[\S5]{PW}, ``A rational first-integral computation'' and the incidence dichotomy,
-the coefficient field can be any algebraically closed field of characteristic zero. In
-particular the unramified rational-plane calculation there reduces to the affine-line
-assertion over such a field by descent to finitely generated coefficients. The incidence
-dichotomy says that a finite-position extension is finite in the full jets, while in the
-other case the marked incidence joins freely by tensor product over the cut, geometrically
-integrally. The dichotomy uses only the indicated formal derivatives, transversality and
-the joint constants.
-\item To see precisely which comparisons are needed, argue by word length as in \cite[\S12]{PW},
-``The free ends''. If the first end fails to be free, the two ends are separately free
-over the middle by shorter words. Failure of joint freeness makes the composite finite
-over each singly marked field. The equal-center comparison and its corollary in
-\cite[\S8]{PW} imply equality of the two singly marked extensions. To see why an
-equal-center comparison applies even with a middle word, conjugate the last mark over the
-first singly marked field. Its original and conjugate choices are over the \emph{same} cut
-and the same middle, both free, with composite finite over each. The comparison makes them
-equal. In characteristic zero this gives degree one for the last mark, and exchanging the
-roles gives the converse. With empty middle the positions coincide, contrary to reduction.
-Otherwise write the path $A\,M\,U\,B$. The first middle mark $M$ is free over $U\,B$ by
-the shorter assertion. It can be replaced by an independently joined second incidence,
-fixing $U,B$. This is precisely the nonalgebraic switch of \cite[\S9]{PW}. All these
-comparisons are in formal fields. In \cite[\S8]{PW} the two nearby marks at an ordinary
-fold give independent individual fields by Taylor translation. The transverse implicit
-solution, Laurent order test and comparison of relative bases in the residue use only
-separability and the formal graph identities. They do not require the combined list to be
-the extension of a real path.
-\item If the individual jet field has infinite transcendence degree, the conormal and isometry
-lemmas of \cite[\S9]{PW} finish the switch. Their differential bases and the curvature
-calculation on the irreducible unit conic are algebraic over the constants. In finite
-transcendence degree use \cite[\S10]{PW}. Taylor translation on the tangent divisor and
-the relative basis comparison in \cite[\S\S10.1--10.2]{PW} are over the same fields as the
-free products above. At independent offset directions \cite[\S10.3]{PW} forces an element
-of total order one to be a square in the fraction field of a two-variable power series
-ring. That contradiction is unchanged over $L$.
-\item The remaining direction obstruction in \cite[\S10.4]{PW} does use reality. If there is no
-independent pair of directions, the same argument by variation and algebraic conjugation
-gives a common rational tangent direction on both offsets of the generic middle label over
-$L$. It descends to $\mathbb C$. In isotropic coordinates the identity is
-$\Xi(P+n)=\Xi(P-n)=\tau(P)$, where $n$ is a unit normal and $\tau$ the tangent ratio.
-Clear denominators with a fixed bound on the degrees of numerator and denominator of
-$\Xi$. These are linear equations on their coefficients. Imposing both normal signs allows
-even and odd parts to be reduced using the normal quadratic equation, giving relations in
-the individual jet field alone. By \S\ref{sec:4.1} the linear equations are defined over
-$\mathbb C$, including the requirement of a nonzero denominator by choosing one nonzero
-coefficient. Thus a solution exists there. Offset coordinates are algebraically
-independent, so the rational direction is unique. Evaluation on the original real label
-makes it a real direction by conjugation, equivalently $\Xi\Xi^*=1$ in isotropic notation.
-For clarity the conjugation here acts on coefficients and interchanges $w=X_1+iX_2$ and
-$\bar w=X_1-iX_2$. On the real graph the tangent ratio has unit modulus. Thus $\Xi\Xi^*-1$
-vanishes at the offset, a generic plane point, and is identically zero as a rational
-function. The two-offset direction lemma of \cite[\S10.4]{PW} on that original graph
-excludes it. This supplies the needed real premise without imposing a real structure on
-$L$.
-\end{itemize}
+\medskip\noindent
+\textit{1. Constants and a single incidence.}
+At any cut the two commuting derivatives are an invertible change of the
+increment derivatives. Their joint constants are $L$, by embedding the formal
+fraction field in an iterated Laurent field. This remains true in an algebraic
+extension. Differentiating the monic minimal polynomial of a constant makes
+each coefficient constant by minimality, and $L$ is algebraically closed.
+The same argument with one graph variable applies to an individual mark.
+By \S\ref{sec:4.1} its label is the scalar extension of the original label.
+In particular a tangent of nonzero bilinear square stays nonisotropic.
+Both offsets $P\pm n$ by a unit normal are generic plane points. A constant
+offset puts $P$ on a circle, and a moving algebraic offset recovers its normal
+algebraically from its tangent, hence also the position $P$. Either conclusion
+contradicts nonalgebraicity.
 
-These are all the steps used in the single nonalgebraic label induction. In particular no
-sign comparison between two different algebraic labels over $L$ is needed.
+Use isotropic center coordinates $(w,\bar w)$ and position $(W,\bar W)$,
+where the bar denotes the second coordinate. Then
+$z=W-w$, $\bar W-\bar w=z^{-1}$. The mark coordinate and the circle parameter
+are local coordinates by transversality, so the incidence is $\mathcal J_A(z)$
+with $z$ free over $\mathcal J_A$. Its position already has dimension two
+over $L$. Thus $z$ is transcendental over the bare plane $K_C$ as well.
+
+For a differential path field $D$ at this cut use the incidence dichotomy of
+\cite[\S5.2]{PW}. If $z$ is algebraic over $D$, then $D(P)$ is finite and
+contains all jets. Indeed the two derivatives extend by separability, and
+iteration of a phase derivative divided by its nonzero derivative of the
+graph coordinate recovers the jets. Otherwise the rational first-integral
+calculation there gives, for every finite algebraic $D'/D$,
+\[
+ \ker_{D'(z)}(z\partial_w-z^{-1}\partial_{\bar w}-z\partial_z)
+          = L(W,\bar W).
+\]
+The calculation uses formal Taylor shifts and linear descent of a denominator.
+Its unramified-line step works over any algebraically closed field of
+characteristic zero. One can descend the finitely many equations and branch
+data to the algebraic closure of a finitely generated field over $\mathbb Q$
+and embed that field in $\mathbb C$. Geometric irreducibility and the
+ramification indices are unchanged by further algebraically closed extension.
+Equivalently, Riemann--Hurwitz excludes any connected cover of degree
+$e>1$ ramified only at infinity, since its ramification sum is at most $e-1$.
+The remaining generic-circle argument of \cite[\S5.2]{PW} uses separability
+and the two independent center coordinates.
+
+Indeed $z\partial_w-z^{-1}\partial_{\bar w}$ moves the center tangentially
+to the unit circle about the mark. By transversality it kills the position
+and every jet, and it sends $z$ to $-z$, giving the displayed derivation
+on $D'(z)$. In the composite with $D'$ a shortest
+linear dependence of jets or their rational functions over $D'(z)$,
+normalized at one term, would therefore have coefficients in $L(W,\bar W)$.
+Thus a basis of $\mathcal J_A$ over this position field stays independent.
+Adjoin $z$ first and then this basis, clearing denominators. This proves
+freeness over $D$ and disjointness from every finite $D'/D$, hence regularity
+since passage to the algebraic closure is a directed union of these
+tests and domains over an algebraically closed field are geometrically
+integral. All tests involve only finitely many elements.
+In particular the lemma holds for a single mark.
+
+\medskip\noindent
+\textit{2. A shortest dependence and comparison at one center.}
+Choose a shortest failure, in either direction, with ends $A,B$ and middle
+field $E$. Each end is separately free over $E$ by induction. The two
+adjunctions are jointly free in one order if and only if they are so in
+the other, by associativity of tensor product over $E$ and localization.
+Step~1 therefore makes their composite finite over each of
+$E(\mathcal J_A)$ and $E(\mathcal J_B)$, even for infinite $h$.
+
+We use the equal-center part of \cite[\S8.2]{PW}. We spell out why its
+formal comparison survives this change of constants. At a generic tangent
+center $C_*=P+n$ put
+\[
+ F(x,C)=(P(x)-C)^2-1,\qquad
+ D_P(C)=-F(x_*(C),C),\qquad F_x(x_*(C),C)=0 .
+\]
+Here $F$ denotes the local incidence equation. With $\kappa_n$ the
+curvature relative to $n$, one has $F_{xx}=2(P'\cdot P')(1-\kappa_n)$
+at contact. This is nonzero since the offset moves, and $dD_P\ne0$
+since the radius has square one.
+Completing the square in $x-x_*(C)$ gives the ordinary fold $r^2=D_P(C)$.
+The tangential component of $C-P$ is a unit times $r$. Choose a relative
+transcendence basis of the background over $K_{C_*}$ independent of the
+tangent data, choose compatible algebraic sheets, and Taylor translate the
+background in $C$. This realizes the free first incidence. In residue at
+$r=0$ and then at zero tangential increment one recovers the independent
+data, and the angle of positive order supplies the extra dimension.
+We use this dimension test also below. For a finite type domain a nonzero
+kernel lowers transcendence degree, as is seen by lifting a transcendence
+basis of the image and adjoining a nonzero kernel element. In infinite
+dimension one tests finite sets, including the coefficients of the algebraic
+equations of the entries being tested.
+
+The two near roots give independent individual fields. With the first mark
+fixed and angle varying, the other graph increment has positive finite
+order. Taylor independence in one variable, as in \S\ref{sec:4.1}, applies
+after this injective substitution. Their common center is finite over the
+two positions, so individual dimensions $h_1,h_2$ on finite truncations
+give precisely $(h_1+1)+(h_2+1)-2$. The background basis remains independent
+by taking first the lowest angle coefficient and then the lowest tangential
+coefficient. The two-root coefficients use only the tangent data up to
+algebraic extension. In particular the other position is transcendental
+over the first incidence with background.
+
+For a second free mark $Q$ at this same center, finite over the first
+incidence with background and conversely, expand in fractional powers of
+$r$ over the algebraic closure of the tangential Laurent field.
+Indeed a finite extension of this complete Laurent field has trivial
+residue extension and is obtained by extracting a root of $r$, since
+units have roots in characteristic zero with algebraically closed residue.
+Off the fold the change from cut derivatives to $\partial_r,\partial_s$
+is invertible, with $s$ the tangential increment. Uniqueness of the
+separable lift identifies these with termwise derivatives on the chosen
+sheet. No coordinate of $Q$ can have a pole. In isotropic
+coordinates a pole of order $p>0$ in one forces the other to equal the
+corresponding center coordinate modulo positive order. Its $s$ derivative
+has nonzero residue, so the Jacobian of $Q$ has a nonzero term of order
+$-p-1$, contrary to rank one. A constant residue would put the moving
+offset on a fixed circle, impossible by Taylor independence. For a regular
+projection $Q=(X,Y)$ with $\partial_s X_0\ne0$, subscripts zero denoting
+residue, rank one restores the graph by
+\[
+ Y=\sum_{j\ge0}\frac{((\partial_s X_0)^{-1}\partial_s)^jY_0}{j!}
+                     (X-X_0)^j .
+\]
+Indeed both sides are killed by
+$\partial_r-(\partial_r X/\partial_s X)\partial_s$ and agree in residue.
+On a difference of first positive order the first derivative would dominate.
+The jets follow by division by $\partial_s X$.
+
+If $Q$ is transverse in residue, lift $r\mapsto-r$ to the fractional
+parameter, fixing the residue field. Exchanging the near roots of $P$ fixes
+the center, background and restored graph, hence fixes $Q$ by implicit
+uniqueness. The other $P$ would be algebraic over the joint field, a
+contradiction. At tangency the residue is $P$ or its antipode $P+2n$,
+by differentiating incidence. In the first case only the original root
+is possible by the two-root independence. In the other, the antipodal
+graph is nonalgebraic by reversing the offset. Its fold has the same
+discriminant divisor, so its roots are series on the same cover after
+taking a square root of a unit. At fixed $P$ the antipodal mark moves
+as the angle varies, since two distinct fixed points allow only finitely
+many centers. Taylor independence again supplies two position coordinates
+over the initial individual field where the circle adds only one, with
+the background basis still independent. This proves the equal-center
+comparison over $L$.
+
+For an empty middle this comparison forces cancellation. Otherwise
+conjugate $B$ over $E(\mathcal J_A)$. The two choices of $B$ are free
+over $E$ at the \emph{same} cut, and their compositum is finite over each
+singly marked field by the two finite inclusions. Separability preserves
+the differential identities under conjugation. The comparison forces
+the choices to coincide, so the degree is one. Reversing the argument yields
+\[
+ E(\mathcal J_A)=E(\mathcal J_B).
+\]
+The cuts of $A$ and $B$ themselves need not agree.
+
+\medskip\noindent
+\textit{3. Switching the middle mark.}
+Write the word $A\,M\,U\,B$, put $G=E_U$, and let $H$ be the incidence
+of $M$ read backwards from the cut $C$ between $M$ and $U$. Thus $E=GH$.
+By induction on $M\,U\,B$, $H$ joins freely to $G(\mathcal J_B)$ over
+$K_C$. Adjoin an independent second copy $H'$ at $C$, fixing $G$ and
+$\mathcal J_B$. Transport the rational expression for $A$ through the
+equality of Step~2, obtaining $A'$. Denote the incoming centers of the
+two choices by $C_-,C_+$ and put $\widetilde E=GHH'$. The two presentations
+of the common field $\mathcal F$ are
+\[
+ \begin{aligned}
+ \mathcal F
+ &=\operatorname{Frac}\big(GH(\mathcal J_A)\otimes_{K_C}H'\big)
+  =\operatorname{Frac}\big(GH(\mathcal J_B)\otimes_{K_C}H'\big)\\
+ &=\operatorname{Frac}\big(GH'(\mathcal J_B)\otimes_{K_C}H\big)
+  =\operatorname{Frac}\big(GH'(\mathcal J_{A'})\otimes_{K_C}H\big).
+ \end{aligned}
+\]
+The middle identification interchanges the order of the two free factors
+over $G(\mathcal J_B)$. Regularity gives domains. Localizing the first
+and last products over $\widetilde E$ preserves the respective free
+incidences at $C_-$ and $C_+$, and either middle product does so for $B$.
+Thus, with all three marks separately free,
+\[
+ \widetilde E(\mathcal J_A)=\widetilde E(\mathcal J_{A'})
+                         =\widetilde E(\mathcal J_B).
+\]
+All products carry the cut derivatives by the chain rule. This construction
+uses no simultaneous choice of an automorphism fixing two lists.
+
+Realize $H,H'$ by the two near marks on the same $M$ circle, using Step~2.
+On its marked cover let $T$ reflect the center and exchange the roots on
+the resulting circle, as in \cite[\S9.1]{PW}. Reflection reverses the
+tangential component $\nu$ of the radius and moves the center by
+$-2\nu$ times the unit tangent. Exchange reverses $\nu$ to first order
+and fixes the center. In fold coordinates $(s,r)$ with $s$ pulled back
+from the offset coordinate, the map is
+\[
+ T(s,r)=(s+c(s)r+O(r^2),\,r+O(r^2)),\qquad c(s)\ne0 .
+\]
+Here $\nu/r$ is a unit and the offset is regular. Starting on $C_-$,
+the two reflections through the common $C$ project $T^2$ to $C_+$.
+In particular $C_+-C_-$ has a nonzero linear term in $r$ along the
+nonisotropic offset tangent.
+
+\smallskip\noindent
+\textit{Infinite jet transcendence degree.}
+In this case $x,f_0,f_1,\ldots$, where $f_i=f^{(i)}(x)$ at $A$, are
+algebraically independent. A first dependence would, by implicit
+differentiation, put all subsequent jets in a field of finite transcendence
+degree. In $\Omega^1_{\mathcal F/\widetilde E}$ the forms
+$\theta_i=df_i-f_{i+1}\,dx$ form a basis. Freeness leaves only the
+differentiated incidence relation, in which the coefficient of $dx$ after
+this substitution is $2(P-C_-)\cdot(1,f_1)\ne0$. For either cut derivative
+$\partial$, the rule $\nabla_\partial db=d(\partial b)$ with the Leibniz
+rule on coefficients is well defined since $\partial$ preserves the base.
+It gives $\nabla_\partial\theta_i=(\partial x)\theta_{i+1}$.
+The basis $\eta_i$ at $A'$ has the same rule with parameter $y$.
+If the largest index in $\eta_0$ is $j$, a constant combination of cut
+derivatives nonzero on $x,y$ shows that the largest index in $\eta_i$
+is $j+i$. Spanning forces $j=0$. Comparing $\theta_1$ coefficients for
+both derivatives now makes the phase differentials of $x$ and $y$
+proportional.
+
+Consequently $C_-\mapsto C_+$ takes the germ of a unit circle with
+$A$ fixed to a unit circle with $A'$ fixed. Write $D,D_2$ for its first
+and second differentials. We have $\det D=1$ by the center Jacobians.
+The input radius is generic over $\widetilde E$ by freeness, so the
+squared curvature identity holds on the unit conic, with either choice
+of normal for a unit tangent $v$. As in \cite[\S9.2]{PW},
+\[
+ d_\pm=\det(Dv,D_2(v,v)\pm DJ_0v),\qquad
+ d_\pm^2=((Dv)\cdot(Dv))^3,\qquad d_+-d_-=2 .
+\]
+Thus $d_\pm=\pm1$. Irreducibility makes the quadratic form constant
+on the conic, with constant of cube one and, by the determinant, square
+one. Hence $D^{\mathsf T}D=I$. Pull the metric identity back to the
+$M$ cover. It holds off the fold and extends there by equality of regular
+series. At $r=0$ the $r$ derivative of $C_-$ at fixed $s$ vanishes,
+whereas that of $C_+$ has nonzero square by the displacement of $T^2$.
+This contradiction finishes the infinite case.
+
+\medskip\noindent
+\textit{4. Finite jet transcendence degree. First specialization.}
+For the rest of the proof $2\le h<\infty$. We first place $M$ at
+tangency on $C$, leaving $A$ unconstrained. The purpose is to determine
+the graph and the branch on which the switched formula takes its values
+before imposing a second tangency. We follow \cite[\S\S10.1--10.2]{PW},
+keeping track of the coefficient fields.
+
+Let $T_0$ be the individual field of $M$ with its chosen unit normal $n$
+and unit tangent $t_M$ at $P$. Either normal gives an ordinary generic
+offset $C_*=P+n$. In residue identify $K_C$ with $K_{C_*}$. Place a
+transcendence basis of $G/K_C$ independently over $T_0$, choosing
+compatible algebraic sheets, and adjoin $B$ freely at its cut. Set
+\[
+ D=G(\mathcal J_B),\qquad E^0=T_0G,\qquad F^0=T_0D,\qquad
+ \operatorname{trdeg}_{E^0} F^0=h-1>0 .
+\]
+Indeed the free $B$ incidence has dimension $h+1$ over $L$ above a
+two-dimensional plane. A relative basis of $D/G$ stays independent over
+$E^0$. The argument works on each such choice of sheets. Use the same
+ones in the next specialization.
+
+Let $s$ increment the graph coordinate of $M$, and take the outgoing
+tangential component $\nu$ as angle coordinate, so that
+$C(0,\nu)=P+\nu t_M+\sqrt{1-\nu^2}\,n$ with square root one at zero.
+Now $s$ is the graph increment, a regular change on the marked cover.
+Taylor translate $D$ in the center to $C(s,\nu)$. The dimension test
+of Step~2 embeds $DH$ in this expansion. At $\nu=0$, setting $s=0$
+recovers $T_0$ and the independent background and end bases, and
+$\nu$ adds the missing dimension. Adjoining the algebraic frame does
+not affect the count.
+
+On $F^0$ let $\delta$ be graph differentiation on $T_0$ and put
+$\delta b=\sum_i(\delta C_{*,i})\partial_{C_i}b$ for $b\in D$.
+The prescriptions agree on the plane. Assign the latter values on
+the two consecutive relative bases just chosen and extend by separability.
+Differentiating the minimal equations over the bases proves the formula
+on the chosen sheets, even if a polynomial factors after scalar extension.
+With $\mathcal T_s=\exp(s\delta)$, every rational entry of $DH$ has
+the expansion
+\[
+ b(0,\nu)=\sum_{j\ge j_0} b_j\nu^j,\qquad
+ b(s,\nu)=\sum_{j\ge j_0}\mathcal T_s(b_j)\nu^j,\qquad b_j\in F^0 .
+\]
+For middle data this is graph translation. On $D$, including every
+center derivative, $\mathcal T_s$ is Taylor translation by $C(s,0)-C_*$
+by the chain rule. The remaining translation by $C(s,\nu)-C(s,0)$
+composes with it by the binomial formula. This proves the identity for
+polynomials. If all coefficients at $s=0$ vanished, they would vanish
+after translation, contradicting the embedding for a nonzero element.
+The first nonzero coefficient translates to a unit with the same
+constant term. Laurent division therefore proves the formula for
+quotients, preserving the exact angle order at $s=0$.
+
+The other middle root requires no new transcendence. At the translated
+first coordinate $x_s$, divide $F(x_s+\eta,C(s,\nu))$ by its known
+factor $\eta$. The quotient vanishes at $\eta=\nu=0$ and its
+$\eta$ derivative there is $F_{xx}/2\ne0$. Recursive implicit solution
+and graph substitution put the second increment and its jets in
+$\mathcal T_s(T_0)[[\nu]]$. Thus every Laurent coefficient of a
+rational expression in the two middle marks lies in the translated
+tangent field $\mathcal T_s(T_0)$, up to any algebraic frame choice.
+This smaller field will matter in Step~5.
+
+By Step~2 the entries of $A$ are rational in $DH$. The rank-one pole
+test and graph restoration of that step apply at the moving offset
+$C_-(s,0)=C(s,0)$. In particular the residue position moves. For a
+moving coordinate $\mathcal T_s(X_0)$ we have $\delta X_0\ne0$, and
+the residue jets at $s=0$ are obtained from $Y_0$ by iterating
+$(\delta X_0)^{-1}\delta$. If the end were tangent, differentiating
+incidence would put its residue at a unit normal translate of this
+offset. The restored graph would then be algebraic in the middle jet
+data coefficient by coefficient. Its contact is ordinary since both
+the graph and its offset move. The nearby fold solutions, including
+their jets, would use only algebraic extensions of the middle data in
+their coefficients. This is incompatible with the nonempty relative
+basis of $F^0/E^0$ coming from $B$. Indeed in a relation among its
+translated lifts over $G,H$ and those solutions, clear denominators
+and take the least angle order, then the least $s$ order. The first
+nonzero row gives a relation on the basis over an algebraic extension
+of $E^0$. Yet Step~2 recovers the lifts rationally from these very
+data. Thus the limiting $A$ incidence is transverse.
+
+Write $\mathcal J_A^0$ for its residue jets including position at
+$s=0$. Transverse implicit solution on the restored graph gives all
+angle coefficients of $A$ in $E^0(\mathcal J_A^0)$. Use the reverse
+rational expressions for $B$ from Step~2. If a denominator starts
+at order $m>0$, divide numerator and denominator by $\nu^m$ before
+taking the residue. Its leading coefficient survives at $s=0$ by the
+translation formula, and regularity of the output ensures the numerator
+has order at least $m$. Thus all residue jets of $B$ are recovered and
+\[
+ E^0(\mathcal J_A^0)=F^0 .
+\]
+The reverse inclusion here follows from the residue derivatives in $F^0$.
+The specialized $A$ incidence satisfies its original polynomial
+relations in a regular chart. By Step~1 the free incidence algebra
+over $E^0$ is a domain of relative dimension $h-1$, already attained
+in the image. The dimension test proves that this transverse residue
+is free.
+
+Exchanging the two near $M$ roots is a regular involution of the cover.
+It fixes $C$, its Taylor-translated
+$G,B$ data and the divisor $\nu=0$ pointwise. It substitutes the other
+middle mark in the expression for $A$. Graph restoration expresses the
+regular position and jets on a single graph recentered at $s=\nu=0$,
+so this substitution puts $A'$ on that graph as well. Replacing $B$
+by its rational expression through $A$ gives the switched formula
+over $G,H,H',\mathcal J_A$. Its Laurent expansion agrees with the unique
+transverse lift at $C_+$, coefficient by coefficient over the free
+residue just proved. We must still ensure that the formula can be used
+at a second fold.
+
+\medskip\noindent
+\textit{5. Second specialization at distinct offset tangents.}
+Place ordinary tangent data of $A,M$ over the same generic $C_-$.
+Choose independent relative transcendence bases over this plane
+and allow either normal and any compatible algebraic conjugates on
+each side. Suppose the two offset tangent lines are distinct. The
+fold equations $D_A,D_M$ of Step~2 have independent differentials,
+hence are coordinates in the incoming plane. Over an algebraically
+closed field $k$ containing the chosen data and the independent
+background, the joint marked cover has ring
+\[
+ R=k[[a,r]],\qquad D_A(C_-)=a^2,\qquad D_M(C_-)=r^2 .
+\]
+Use $T^2$ on the middle cover to obtain $C,C_+$ and the two middle
+marks, and translate $G$ at $C$. We show that the switched coordinate
+is meromorphic in $R$ and forces $D_A(C_+)$ to be a square.
+
+Use the middle coordinates $(s,\nu)$ of Step~4, related to the incoming
+ones by reflection at the chosen mark. With $D(s,\nu)=D_A(C_-(s,\nu))$,
+\[
+ R=k[[s,\nu]][a]/(a^2-D(s,\nu)),\qquad
+ k_1=\operatorname{Frac}(R/(\nu)).
+\]
+Distinct directions give a simple zero of $D(s,0)$ in $s$. Thus
+$R/(\nu)$ is a domain with uniformizer $\bar a$, and $1,\bar a$
+are independent over $k((s))$. At its generic point lift the specified
+root $\bar a$ to the simple root of $a^2=D(s,\nu)$ over $k_1[[\nu]]$,
+fixing $s$. This embeds $R$ in $k_1[[\nu]]$, since in a nonzero sum
+$u+av$ the lowest $\nu$ coefficients of $u,v$ cannot cancel against
+$1,\bar a$. In particular $\operatorname{Frac} R$ embeds in $k_1((\nu))$.
+
+We verify the field of definition of the transverse residue on this
+divisor, following \cite[\S10.3]{PW}. Take finite truncations containing
+positions and first jets, of individual dimensions $h_A,h_M$, and
+background dimension $g$ including the cut plane. At $a=r=0$ the
+dimension is
+\[
+ 2+(h_A-2)+(h_M-2)+(g-2)=h_A+h_M+g-4 .
+\]
+On $\nu=0$ the tangential component at $A$ is a unit times $\bar a$
+by its ordinary fold. In particular $A$ is transverse at the generic
+point of this divisor. The independent values at $\bar a=0$ lift
+to independent residues, and the positive-order angle adds one
+dimension. This reaches $h_M+(g-2)+(h_A-1)$, exactly the dimension
+of the free transverse $A$ incidence over the middle tangent data with
+background. The dimension test works with the selected algebraic
+sheets since we can make the same choices in Step~4. Taking truncations
+large enough for the entries in question proves that the relative
+bases of $G$ and the transverse $A$ incidence in residue are jointly
+independent over $\mathcal T_s(T_0)\subset k_1$. One cannot enlarge
+this base to all series in $s$ with coefficients in $k$.
+
+Lift a finite part of these bases to entries $Z$ regular in $\nu$.
+If $\sum_I b_I Z^I=0$ were a nontrivial relation over the two middle
+marks, clear denominators, collect distinct monomials and put
+$m=\min_{b_I\ne0}\operatorname{ord}_\nu b_I$. After division by
+$\nu^m$ and reduction we would have
+\[
+ \sum_I ([\nu^m]b_I)\,\overline Z^{\,I}=0
+\]
+with a nonzero coefficient row over $\mathcal T_s(T_0)$ by the divided
+incidence equation in Step~4. A finite algebraic frame extension
+does not affect independence. This is impossible. The two middle
+marks themselves have the free product dimension by Step~2. Together
+these tests realize the full product of Step~3, first adjoining the
+second middle incidence and then the free $A$ incidence. Regularity
+and the dimension test exclude a kernel also on algebraic entries.
+Consequently no nonzero denominator of the switched expression vanishes
+identically in $R$. To see the specialization of the quotient explicitly,
+write such a denominator in Step~4 as $\nu^m(b_0+O(\nu))$ with $b_0\ne0$.
+Its coefficients are rational in the middle tangent, background and
+transverse residue jets, by implicit solution and Taylor translation.
+The free residue embedding just proved sends $b_0$ to a nonzero element
+of $k_1$ on the chosen sheet. The normalized denominator is therefore a
+unit in $k_1[[\nu]]$, even if the original denominator vanished along
+the divisor. Uniqueness of the two implicit solutions, for the other
+middle root and the transverse end, identifies the specialized expansion
+with the one computed in $R$ after passing to $k_1((\nu))$.
+
+To avoid evaluating a graph series at a possible pole, take the two
+near graph coordinates above the $A$ fold. Their sum and product
+are even in the square root, while their difference is that root
+times a unit. They define a monic quadratic over the center ring with
+discriminant $D_A$ times a square unit. At $C_+$ the switched coordinate
+satisfies this quadratic in $k_1((\nu))$, since Step~4 identifies it
+with the unique transverse lift of the chosen simple residue root.
+Both the coordinate and the polynomial coefficients belong to
+$\operatorname{Frac} R$, so the identity holds there. Completing the
+square makes $D_A(C_+)$ a square in this field.
+
+On the other hand $C_+-C_-$ has a first-order term $r v$ with $v$
+a nonzero multiple of the $M$ offset tangent by Step~3. Thus
+\[
+ D_A(C_+)=a^2+r\,dD_A(v)+O((a,r)^2),\qquad dD_A(v)\ne0 .
+\]
+Its total order is one. Lowest homogeneous parts multiply in $R$, so
+total order extends by subtraction to its fraction field and is even
+on squares. This excludes distinct offset tangents.
+
+\medskip\noindent
+\textit{6. Descent of the common direction.}
+All independent choices over the generic plane must therefore have
+the same offset tangent. With one side fixed, the relative parameters
+on the other can vary freely, and every algebraic conjugate can be
+paired with that fixed choice. Hence the direction is algebraic over
+the plane and fixed by all its conjugations, so is rational there
+by separability. Interchanging the sides shows it is common to both
+normal choices. In isotropic coordinates its ratio
+$\Xi\in L(w,\bar w)^*$ satisfies on the individual $M$ label
+\[
+ \Xi(P+n)=\Xi(P-n)=\tau(P),\qquad \tau=dW/d\bar W .
+\]
+We now descend this statement before using reality. Fix the degrees
+of a numerator and denominator of $\Xi$, normalize a nonzero denominator
+coefficient to one and cross multiply both identities. Adding and
+subtracting the two signs and dividing the odd part by the normal
+radical removes that radical by its quadratic equation. Clearing
+individual denominators leaves linear equations in the unknown
+coefficients with entries in the original jet field. Expand the
+finitely many entries in a $\mathbb C$-basis of their span.
+By \S\ref{sec:4.1} this basis stays independent over $L$, so the
+resulting complex linear system is consistent over $L$ and hence
+over $\mathbb C$ by row reduction. Neither offset annihilates the
+normalized denominator because each is a generic plane point. The
+rational function is unique already on one such point.
+
+On the original real graph the tangent ratio has modulus one.
+If $*$ conjugates coefficients and interchanges $w,\bar w$, evaluation
+on a real offset gives $\Xi\Xi^*=1$ there, hence identically by
+genericity. We may now apply the real two-offset obstruction of
+\cite[\S10.4]{PW} on the original nonalgebraic label. It rules out
+this rational direction field. This finishes the finite case without
+any real structure on $L$.
+
+Both cases contradict a shortest failure. Finally the tensor injection
+preserves independence of the powers of the circle parameter from
+Step~1 over the suffix, proving the last assertion.
+\end{proof}
 
 In either case, if the composite center map were the identity, both centers incident to
 the first position would belong to the suffix field. They are distinct by transversality.
@@ -1152,7 +1638,8 @@ centers, the impact $X$ is jointly meromorphic on the tube
 A denominator cannot become identically zero on an open subset since the tube is connected
 to the basic strip. We only need this guaranteed width for $X$.
 
-We recall two facts from \cite[\S4.5]{O}. A meromorphic function on a parameter disk times
+We use the product and disk continuation statements of
+\cite[Lemma~4.6 and Corollary~4.7, pp.~39--40]{O}. A meromorphic function on a parameter disk times
 an annulus, extending through the inner disk over a nonempty open set of parameters,
 extends on the product with the whole disk. For holomorphic data this is vanishing of the
 negative Laurent coefficients by the identity theorem. For meromorphic data one works
@@ -1180,8 +1667,9 @@ permits motion of analytic disks with coherent data on their boundary collars an
 initial full-disk extension (\cite[Corollary~4.7]{O}). For holomorphic fillings the
 maximum principle retains boundary bounds.
 
-In particular $b$ is superharmonic, including the identically infinite case
-(\cite[Proposition~4.8]{O}). Indeed take a parameter circle $t=t_0+r\zeta$ and a
+Applying the argument of \cite[Proposition~4.8]{O} to the center gives
+superharmonicity of $b$, including the identically infinite case.
+Indeed take a parameter circle $t=t_0+r\zeta$ and a
 nonnegative trigonometric polynomial strictly below its boundary widths. Write the
 polynomial as $\Im g(\zeta)$ on the circle with $g$ holomorphic polynomial. The disks
 \[
@@ -1200,7 +1688,9 @@ If $t_0$ is real and $b(t_0)<\infty$, no joint meromorphic germ agreeing below c
 the upper boundary at even one phase.
 \end{proposition}
 \begin{proof}
-Suppose it could. Take a horizontal arc with a band about $b(t_0)$ reaching $b(t_0)+2\eta$
+We adapt \cite[Theorem~4.9, p.~41]{O} using the endpoint lemma of
+\S\ref{sec:4} for centers. Suppose such a germ exists. Take a horizontal
+arc with a band about $b(t_0)$ reaching $b(t_0)+2\eta$
 for some $\eta>0$, with a bottom overlap on a common primary strip for all nearby
 parameters. For each nearby real irrational $t_1/(2\pi)$ and each real phase choose
 $m<0<n$ whose translates by $mt_1,nt_1$ lie in that arc. A finite collection of open phase
@@ -1709,7 +2199,19 @@ The error is a small fraction of the depth. The input aperture can be chosen ind
 of $K$. Increasing the target aperture changes the required input aperture without
 enlarging the estimate constant or changing the smallness requirement for $\epsilon$.
 
-First fix a small $\gamma>0$. In the directions $|\Im t|\ge\gamma|t|>0$ use evenness to
+\paragraph{Order of choices.}
+Once $\alpha$ is fixed, choose the depression factor $D_0$ with $D_0^\alpha>10$
+and then the steepness cutoff $\gamma$ small enough for the boundary arcs below.
+These determine a bound $C_0$ for the disk perturbation in units of depth.
+Choose $m\ge m_0$ with $m+C_0<mD_0$ and then $L$ to contain the perturbed
+disks and slants of slope at most $1/\gamma$. The ratio bound $K$ enters
+the thickness $c_K$ and the tolerance in the step ratio. With these fixed,
+choose $\epsilon$ small and then $d$ small so that $rd^{-\alpha}\le Kd^{1-\alpha}$
+is small as well. Enlarging $m_0$ costs aperture alone. A prescribed pair of
+real half shifts is included in the target before making these choices.
+
+\paragraph{Steep directions.}
+In the directions $|\Im t|\ge\gamma|t|>0$ use evenness to
 choose the upward step. The starting values have displacement $O(t^2)$ and step ratio
 $1+O(t^2)$. We allow end depths $x_j\ge d/2$ and parameters $|t|\le10r(x_j/d)^\alpha$. The
 largest such parameter tends to zero. While the displacement is a small fraction of local
@@ -1748,8 +2250,8 @@ choices agree by the equation on the slab and uniqueness of the nearby root. Thi
 joint continuation along each vertical path. Such germs agree in neighborhoods of adjacent
 paths by comparison through a finite chain of common germs.
 
-For the other directions use $(s-y)/t^2$. Fix $D_0$ large with $D_0^\alpha>10$ and choose
-$\gamma$ small enough as follows. At a target $(y_c,t_c)$ of depth $\delta$ put
+\paragraph{Filling the other directions.}
+Use $(s-y)/t^2$. At a target $(y_c,t_c)$ of depth $\delta$ put
 $R=r(\delta/d)^\alpha$ and take disks
 \[
   t=t_c+3R\zeta,\qquad y=y_c+g(\zeta)+w ,
@@ -1876,7 +2378,7 @@ Item 3 again gives a contradiction.
 
 \section{Exclusion of exponential limits}\label{sec:8}
 
-The scalar obstruction here is \cite[Theorem~7.1]{O}. We establish its use for all three
+We adapt the obstruction of \cite[Theorem~7.1]{O} to all three
 limits in \S\ref{sec:6}, including a large logarithmic derivative. Let $z_n=x_n+i h_n$,
 $\ell_n>0$, $m_n\to\infty$ and $b_n=\ell_nm_n\to\infty$. Suppose the shape strips in the
 coordinate $S=(x-z_n)/\ell_n$ exhaust the plane and, uniformly on compact sets,
@@ -2049,8 +2551,21 @@ the nearby-root uniqueness, as in \S\ref{sec:7.1}. The construction gives vertic
 attached holomorphic germs on fixed compact thickenings of such segments. This is the
 tracking argument of \cite[Lemma~7.5]{O}.
 
-Take $T_*=|c_0|^{-1}>0$, $r_0=T_*/32$. Use a deep parameter range containing the disks to
-follow. Fix small $\nu>0$. First obtain joint convergence from below on compact parts of
+\paragraph{Order of choices for the two continuations.}
+Take $T_*=|c_0|^{-1}>0$, $r_0=T_*/32$, $T_0>2T_*$ and
+$1/2<\alpha<\alpha_0$. Fix the deep threshold of \eqref{eq:8.2} before
+choosing any horizontal aperture. At the two regular phases $\pm\theta$
+beside $R$ fix small disjoint neighborhoods and a cutoff $\eta_1$ for the
+outer disks. Next choose the radial excess $\nu>0$ small enough that the
+outer slant drift $O(\nu/\eta_1)$ fits these neighborhoods. Only then choose
+the inner cutoff $\eta$ to give the required depression with upper error
+$\nu/2$. The resulting slants and disks determine a finite aperture.
+Fix compact thickenings of the paths, avoiding both singularities, before
+taking $n$ large. In particular the cutoff absorbing $C_L$ in \S\ref{sec:8.1}
+and the index for compact convergence may depend on this aperture. No path
+is shrunk onto a singularity as $n$ grows.
+
+First obtain joint convergence from below on compact parts of
 \[
   |Tc_0e^{-iY}|\le Re^{-\nu},\qquad |T-T_*|\le 2r_0 .
 \]
@@ -2070,8 +2585,7 @@ disks remain within $Re^{-\nu/2}$ by the maximum principle. Holomorphic disk fil
 the maximum principle on the difference from the model give convergence on target
 neighborhoods. The neighboring-argument identities continue there by analytic identity.
 
-Next fix small phases $\pm\theta$ beside $R$ and take $\nu$ sufficiently small in terms of
-$\theta$. Reach neighborhoods at $T=T_*$ and $w=R e^{v\pm i\theta}$ up to $v=\nu$. Use
+Next reach neighborhoods at $T=T_*$ and $w=R e^{v\pm i\theta}$ up to $v=\nu$. Use
 disks of radius $r_0$ with the same logarithmic compensation. Now take $\Im g\le-4\nu$ on
 $|\Im T'|<\eta_1$ and collars, $\Im g\le\nu$ everywhere and $|g|\le C_1\nu$, using a fixed
 cutoff and scaling a fixed construction. Raise the centers from $v=-C\nu$ for a
@@ -2464,6 +2978,34 @@ in probability for $x$ drawn from $\nu_n$.
 
 The third condition is on the logarithmic derivative. Neither $q$ nor $h$ is required to
 have a vanishing limit.
+
+\paragraph{Order of the limits.}
+In \S\ref{sec:11.2} the penalty is first fixed, then sent slowly to zero,
+and the ancestor is chosen after the maximizing level and the probability
+of the selected set are known. In the reverse implication, starting in
+\S\ref{sec:11.3}, first extract the unweighted scalar law on compact
+depth intervals and fix the contact slope $c$. The subsequent choices
+separate as follows.
+
+\begin{itemize}
+\item In \eqref{eq:11.6} fix $1/2<\alpha'<\alpha_0<c$. For each pair
+$D_j,P_j$ first set the tail cutoff using condition~1, then take $n$
+large on the remaining compact intervals. Under the new sampling law
+choose summable failure bounds over a compact exhaustion and integer
+apertures before selecting centers. Only then pass to a normal limit.
+\item In \eqref{eq:11.7} fix $1-c<\beta<1/2$, $0<\beta_0<\beta$ and
+$a>\max(P'-1,0)$. Hold $x_j$ fixed while transferring both ancestor
+estimates and condition~3. Take the diagonal limit after this transfer.
+For the real width estimate fix $1/2<c_2<c_1<1-\beta$ and the input
+aperture of \S\ref{sec:7}. For each $D$ take $n$ large depending on $D$.
+The resulting width constant is independent of $D$.
+\item For the moving graphs fix $\epsilon$ and the horizontal interval,
+then the aperture and its deep threshold, then $C_*$ large and $c_*$
+small. For the later witnesses fix the exponents and aperture in
+\eqref{eq:10.9} first. Choose each record $U=U_j$ in the limiting law
+before choosing an approximant accurate down to depth $e^{-U-j}$.
+Thus no convergence on a moving compact set is assumed.
+\end{itemize}
 
 \subsection{Consequences of exclusion}\label{sec:11.2}
 
@@ -3493,12 +4035,13 @@ get \eqref{eq:14.1} on the real family and hence throughout the strip.
 
 We prove the analogue of \cite[Theorem~10.3]{O}.
 \begin{proposition}[Boundary contact]
-At almost every point of either phase boundary, at least one $s_j$ has a limit on a shape
-boundary $|\Im x|=H$.
+At almost every point of either phase boundary, every $s_j$ has a finite
+nontangential limit and at least one of these limits lies on a shape boundary
+$|\Im x|=H$.
 \end{proposition}
 
 The functions $\exp(is_j)$ are bounded and bounded away from zero. They have nontangential
-limits almost everywhere by the boundary limit theorem for bounded holomorphic functions.
+limits almost everywhere by Fatou's theorem.
 On a truncated approach cone at such a point, a local logarithm gives a finite limit for
 each actual lift. If all limits are interior on a set of positive measure, consider first
 \[
@@ -3587,11 +4130,17 @@ and stop on first exiting $|\Im y|<b$. Use the unwrapped lift. At time $v$ write
   k_j=-\log\delta_j,\qquad K_j(v)=\sup_{w\le v} k_j(w).
 \]
 Let $\tau_L$ be the first time $\max_j K_j=L$. For large $L$ it occurs before phase exit
-almost surely. Indeed the bounded holomorphic functions $\exp(is_j)$ are Poisson
-extensions of their boundary values. Along Brownian motion they converge almost surely to
-those values at exit by the conditional-expectation martingale. The exit distribution is
-absolutely continuous, so \S\ref{sec:14.2} implies approach to a shape boundary for at
-least one index.
+almost surely. To pass from nontangential limits to Brownian paths, let $g_j$ be
+the nontangential trace of $\exp(is_j)$ and $\sigma$ the phase exit time. The
+Poisson representation and the Markov property give, before exit,
+\[
+  \exp(is_j(y_v))=\mathbb E[g_j(y_\sigma)\mid\mathcal F_v].
+\]
+This bounded martingale converges to $g_j(y_\sigma)$ almost surely as $v\uparrow\sigma$,
+since continuity makes the exit point measurable from the path before exit.
+The exit law is absolutely continuous. Hence \S\ref{sec:14.2} and
+$\Im s_j=-\log|\exp(is_j)|$ give the asserted approach to a shape boundary
+for at least one index. No restriction on the angle of approach of the path is needed.
 
 We record the probability estimates being used.
 
@@ -3811,47 +4360,54 @@ characterization.\hfill\(\square\)
 \clearpage
 \section{Sources and scope of the checks}\label{sec:16}
 
-The following numbers refer to the texts linked in the bibliography.
+The theorem numbers and pages below refer to the dated texts in the bibliography.
 
-\paragraph{From a foliation to analytic coordinates.}
-In \cite{P}, Lemma~2.1, Proposition~2.2 and Lemma~2.3 give the graph
-and closing arguments adapted in \S\ref{sec:2}. Propositions~3.2--3.3
-and Lemma~3.5 give the mesh and Fourier operator framework for
-\S\ref{sec:3}. The joint construction follows Theorem~4.1, especially
-Proposition~4.3 and Lemmas~4.4--4.5. We compute the trial action and
-magnetic endpoint derivatives here.
+\paragraph{Direct inputs.}
+For an algebraic label we use the incidence degree of \cite[\S6.1]{PW}
+and assertion~(I) of \cite[\S12]{PW} on a real reduced list, including
+the relative stabilizer for a repeated label. This uses the divisor
+argument in \S4 and the sign and square-class results in \S\S6--7 and
+11--12 of that paper. For a nonalgebraic label we invoke its real
+two-offset obstruction \cite[\S10.4]{PW} only after descent.
+The scalar and complex-analytic inputs from \cite{O} are Lemma~3.5
+(pp.~25--26) on Fourier division, Lemma~4.6 and Corollary~4.7
+(pp.~39--40) on continuation, Lemma~7.4 (p.~74) on the two model
+singularities, Lemma~9.3 (p.~98) on scalar contact and Lemma~9.7
+(p.~107) on filling a moving graph. We give the estimates or arguments
+at their points of use, including both divisions in \S\ref{sec:3.4}.
 
-\paragraph{Continuation and growth.}
-Lemma~3.5 of \cite{O} gives the Fourier division used in \S\ref{sec:3}.
-The joint boundary argument follows \cite[\S\S4--5]{O}, in particular
-Theorem~4.9 and Lemmas~5.1--5.2. Compare our \S\S\ref{sec:7}--\ref{sec:9}
-with Theorems~6.3, 7.1 and 7.7 and Lemmas~7.2--7.5 of \cite{O}.
-Our \S\S\ref{sec:10}--\ref{sec:12} use the method of Theorem~8.4,
-Proposition~8.5, Theorem~8.6, the reduction in \cite[\S\S8.5--9]{O}
-and the row estimates of \cite[\S11]{O}. Lemma~9.3 and Propositions~9.8
-and 9.10 are the main scalar comparisons. Our \S\ref{sec:11.9} uses
-a zero-free harmonic argument in place of the general mesh theorem.
-For \S\S\ref{sec:14}--\ref{sec:15} compare Theorems~10.3 and 11.10 of
-\cite{O}. The isolation of the mixed magnetic polygons in \S\ref{sec:13}
-supplies the derivative control needed here.
+\paragraph{Magnetic arguments proved here.}
+Our graph and closing arguments in \S\ref{sec:2} follow \cite{P},
+Lemma~2.1, Proposition~2.2 and Lemma~2.3. In \S\ref{sec:3} we compute
+the signed action and its Fourier row, adapting the mesh and Newton
+arguments of \cite{P}, Propositions~3.2--3.3, Lemma~3.5 and Theorem~4.1
+(especially Proposition~4.3 and Lemmas~4.4--4.5). The transport
+lemma in \S\ref{sec:4.2} extends the incidence and comparison arguments
+of \cite[\S\S5.2, 8--10 and 12.1]{PW} to mixed lists over enlarged
+constants. The center width, half shifts and exclusion of reversal in
+\S\ref{sec:5} adapt the proofs of Proposition~4.8, Theorem~4.9,
+Corollary~4.10 and Lemmas~5.1--5.2 of \cite{O}.
 
-\paragraph{Marked incidence fields.}
-In the algebraic case we invoke assertion~(I) of \cite[\S12]{PW}
-on real formal words. Its proof uses the divisor obstruction of
-\S4, the sign and degree computations of \S\S6--7 and the square-class
-arguments of \S\S11--12 of that paper. In the nonalgebraic case we use
-the proof of free adjunction in \cite[\S\S5, 8--10 and 12.1]{PW} as
-explained in \S\ref{sec:4} above. We use neither a classification of
-actual periodic trajectories nor any claim that an analytic magnetic
-integral is algebraic.
+For \S\S\ref{sec:6}--\ref{sec:9} compare Theorems~6.3, 6.8, 7.1 and 7.7,
+Corollary~6.5 and Lemmas~7.2--7.5 of \cite{O}. We derive the magnetic
+kernels and check their regularity on the continuation paths.
+Sections~\ref{sec:10}--\ref{sec:12} adapt Theorem~8.4, Proposition~8.5,
+Theorem~8.6, Propositions~9.8 and 9.10 and Theorem~11.6 of \cite{O}
+to the three scaled fields, using zero-freeness in \S\ref{sec:11.9}.
+Theorems~10.3 and 11.10 of \cite{O} motivate \S\S\ref{sec:14}--\ref{sec:15}.
+The cofactor identity in \S\ref{sec:14} and nonlinear isolation of mixed
+polygons in \S\ref{sec:13} supply the magnetic derivative bounds.
 
 \subsection*{Verification summary}
 The proof is analytic. The fifteen Python programs in the verification suite
 (\texttt{verify/}) check identities and test concrete examples. Exact
 calculations include the signed action through degree six, incidence
 Jacobians, coefficients in the limiting actions, a cubic Wronskian
-and cofactor identities on finite weighted cycles. Finite-field tests
-separate terminal coordinates for three ellipses through four steps.
+and cofactor identities on finite weighted cycles.
+Over the field with 1,000,003 elements, the tests separate the terminal center
+coordinates for an ellipse of semiaxes 3 and 2 at three Larmor radii through four
+reflections. At each $R\in\{1,2,6\}$ the first coordinate alone distinguishes
+$4$, $12$, $36$ and $108$ reduced lists at successive depths.
 Numerical tests compare signed flights, Fourier rows, division at a
 circular trajectory, continued scalar branches, polygon Hessians and
 resonant strings. These tests cannot establish global return, analytic
@@ -3875,6 +4431,10 @@ N.~Berglund and H.~Kunz,
 \href{https://doi.org/10.1007/BF02183641}{\emph{Integrability and ergodicity of classical billiards in a magnetic field}},
 J. Statist. Phys. \textbf{83} (1996), nos.~1--2, 81--126.
 
+\bibitem[Bh]{Bh}
+D.~Bhandari, \emph{Polynomial rigidity of strong-field magnetic billiards},
+\href{https://arxiv.org/abs/2609.18937v2}{arXiv:2609.18937}, October~19,~2026.
+
 \bibitem[B00]{B00}
 M.~Bialy,
 \href{https://doi.org/10.1017/S0143385700000894}{\emph{Rigidity for periodic magnetic fields}},
@@ -3889,6 +4449,10 @@ Electron. Res. Announc. Math. Sci. \textbf{19} (2012), 112--119.
 M.~Bialy, \emph{Magnetic billiards for strong magnetic fields},
 in B.~Albach et al., \emph{Open problems in billiards and quantitative
 symplectic geometry}, p.~1, \href{https://arxiv.org/abs/2602.12896}{arXiv:2602.12896} (2026).
+
+\bibitem[BR]{BR}
+M.~Bialy, \emph{Magnetic billiards: Duality and Radon property},
+\href{https://arxiv.org/abs/2610.33782v2}{arXiv:2610.33782}, November~16,~2026.
 
 \bibitem[BM16]{BM16}
 M.~Bialy and A.~E.~Mironov,
@@ -3905,6 +4469,7 @@ M.~Bialy and A.~E.~Mironov,
 \href{https://doi.org/10.1137/25M1804078}{\emph{Integrable billiards and related topics}},
 in \emph{Proceedings of the International Congress of Mathematicians 2026},
 vol.~5, Invited Lectures (Sections 9--11), SIAM, 2026, 42--58.
+Section numbers refer to \href{https://arxiv.org/pdf/2510.03790v2}{arXiv:2510.03790}.
 
 \bibitem[BMS]{BMS}
 M.~Bialy, A.~E.~Mironov and L.~Shalom,
@@ -3917,26 +4482,41 @@ G.~D.~Birkhoff,
 Amer. Math. Soc. Colloq. Publ., vol.~9, American Mathematical Society,
 New York, 1927.
 
+\bibitem[Laz]{Laz}
+V.~F.~Lazutkin,
+\href{https://doi.org/10.1070/IM1973v007n01ABEH001932}{\emph{The existence of caustics for a billiard problem in a convex domain}},
+Math. USSR-Izv. \textbf{7} (1973), no.~1, 185--214.
+
 \bibitem[P]{P}
 OpenAI,
-\href{https://github.com/openai/math/tree/main/preprints/Continuous-Phase-Foliations-Create-Analytic-Caustic-Collars-September-24-2026}{\emph{Continuous Phase Foliations Create Analytic Caustic Collars}},
+\href{https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Continuous-Phase-Foliations-Create-Analytic-Caustic-Collars-September-24-2026/paper.pdf}{\emph{Continuous Phase Foliations Create Analytic Caustic Collars}},
 preprint, September 24, 2026.
 
 \bibitem[O]{O}
 OpenAI,
-\href{https://github.com/openai/math/tree/main/preprints/Rigidity-of-Smooth-Billiards-with-a-Continuous-Caustic-Collar-September-24-2026}{\emph{Rigidity of Smooth Billiards with a Continuous Caustic Collar}},
+\href{https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Rigidity-of-Smooth-Billiards-with-a-Continuous-Caustic-Collar-September-24-2026/paper.pdf}{\emph{Rigidity of Smooth Billiards with a Continuous Caustic Collar}},
 preprint, September 24, 2026.
 
 \bibitem[PW]{PW}
 Q.~Peng and P.~Wu,
 \href{https://github.com/zxcipo753/magnetic-billiards-ivrii-birkhoff-dichotomy}{\emph{Sharp Dichotomy for Periodic Trajectories, Finite-Order Nondegeneracy, and Algebraic Integrability of Planar Magnetic Billiards}},
-preprint, December 2026,
+preprint, December 15, 2026,
 \href{https://doi.org/10.5281/zenodo.25227204}{doi:10.5281/zenodo.25227204}.
 
 \bibitem[Por]{Por}
 H.~Poritsky,
 \href{https://doi.org/10.2307/1969334}{\emph{The Billard Ball Problem on a Table With a Convex Boundary---An Illustrative Dynamical Problem}},
 Ann. of Math. (2) \textbf{51} (1950), no.~2, 446--470.
+
+\bibitem[RB]{RB}
+M.~Robnik and M.~V.~Berry,
+\href{https://doi.org/10.1088/0305-4470/18/9/019}{\emph{Classical billiards in magnetic fields}},
+J. Phys. A \textbf{18} (1985), no.~9, 1361--1378.
+
+\bibitem[Wu]{Wu}
+Q.~Wu, \emph{Magnetic billiards with a polynomial integral: every field strength},
+preprint, December 5, 2026,
+\href{https://doi.org/10.5281/zenodo.24852274}{doi:10.5281/zenodo.24852274}.
 \end{thebibliography}
 
 \end{document}
