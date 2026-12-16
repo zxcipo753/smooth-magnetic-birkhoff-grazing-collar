@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying preprint when using this work."
+type: software
+title: "Rigidity of Smooth Magnetic Billiards with a Foliated Grazing Collar"
+version: "1.0.0"
+date-released: "2026-12-17"
+authors:
+  - family-names: Wu
+    given-names: Peiwei
+    orcid: "https://orcid.org/0009-0008-3096-1669"
+  - family-names: Peng
+    given-names: Qian
+    email: "qianpeng@student.unimelb.edu.au"
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+contact:
+  - family-names: Peng
+    given-names: Qian
+    email: "qianpeng@student.unimelb.edu.au"
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+repository-code: "https://github.com/zxcipo753/smooth-magnetic-birkhoff-grazing-collar"
+license: MIT
+keywords:
+  - magnetic billiards
+  - Birkhoff conjecture
+  - invariant circles
+  - grazing collisions
+  - rigidity
+preferred-citation:
+  type: unpublished
+  title: "Rigidity of Smooth Magnetic Billiards with a Foliated Grazing Collar"
+  authors:
+    - family-names: Wu
+      given-names: Peiwei
+      orcid: "https://orcid.org/0009-0008-3096-1669"
+    - family-names: Peng
+      given-names: Qian
+      email: "qianpeng@student.unimelb.edu.au"
+      orcid: "https://orcid.org/0009-0009-2486-2485"
+  publisher:
+    name: Zenodo
+  year: 2026
+  date-released: "2026-12-17"
+  version: "1.0.0"
+  url: "https://github.com/zxcipo753/smooth-magnetic-birkhoff-grazing-collar"

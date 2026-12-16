@@ -1,0 +1,47 @@
+{
+  "resource_type": {"id": "publication-preprint"},
+  "title": "Rigidity of Smooth Magnetic Billiards with a Foliated Grazing Collar",
+  "version": "1.0.0",
+  "publication_date": "2026-12-17",
+  "publisher": "Zenodo",
+  "creators": [
+    {
+      "person_or_org": {
+        "type": "personal",
+        "name": "Wu, Peiwei",
+        "given_name": "Peiwei",
+        "family_name": "Wu",
+        "identifiers": [{"scheme": "orcid", "identifier": "0009-0008-3096-1669"}]
+      },
+      "affiliations": []
+    },
+    {
+      "person_or_org": {
+        "type": "personal",
+        "name": "Peng, Qian",
+        "given_name": "Qian",
+        "family_name": "Peng",
+        "identifiers": [{"scheme": "orcid", "identifier": "0009-0009-2486-2485"}]
+      },
+      "affiliations": []
+    }
+  ],
+  "description": "<p>Let a unit-speed particle move in a bounded strictly convex planar domain with smooth boundary of everywhere positive curvature. Between specular reflections the particle follows circles of fixed radius in a constant nonzero magnetic field. We prove that the table is a disk if an open annulus containing a full strip at either grazing end of the collision section is continuously foliated by individually invariant essential circles of regular first returns. Conversely, every disk has such a foliation at both ends. The collar may be arbitrarily thin. The result includes weak, intermediate and strong fields, even when the field strength equals the boundary curvature on an arc.</p><p>First-return geometry and the second variation settle the curvature-matching cases. In the regular regimes a signed short-arc action gives a jointly analytic translation coordinate. Recovery of the intermediate reflections from endpoint derivatives constrains its maximal complex strip. Estimates for the angular derivative and for the logarithm of the curvature parameter, together with nonlinear isolation of stationary polygons containing circular arcs, rule out a nonconstant curvature profile.</p>",
+  "subjects": [
+    {"subject": "Magnetic billiards"},
+    {"subject": "Birkhoff conjecture"},
+    {"subject": "Invariant circles"},
+    {"subject": "Grazing collisions"},
+    {"subject": "Rigidity"}
+  ],
+  "languages": [{"id": "eng"}],
+  "rights": [{"id": "mit"}],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/zxcipo753/smooth-magnetic-birkhoff-grazing-collar",
+      "scheme": "url",
+      "relation_type": {"id": "issupplementto"},
+      "resource_type": {"id": "software"}
+    }
+  ]
+}

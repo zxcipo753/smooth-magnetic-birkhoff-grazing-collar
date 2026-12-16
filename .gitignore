@@ -1,0 +1,39 @@
+# LaTeX build intermediates
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.xdv
+
+# Local working files
+.DS_Store
+/_draft*
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Include only the reproducible checks used by the manuscript.
+/verify/*.py
+!/verify/proof_checks.py
+!/verify/probes.py
+!/verify/threshold_probe.py
+!/verify/near_threshold_probe.py
+!/verify/row_probe.py
+!/verify/chart_probe.py
+!/verify/momentum_probe.py
+!/verify/action_series.py
+!/verify/incidence_probe.py
+!/verify/endpoint_probe.py
+!/verify/branch_probe.py
+!/verify/analytic_probe.py
+!/verify/frozen_probe.py
+!/verify/polygon_probe.py
+!/verify/mixed_probe.py
+!/verify/variable_probe.py
